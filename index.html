@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>个人网站</title>
+  <meta name="description" content="个人介绍网站" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    window.difyChatbotConfig = {
+      token: 'YOKHnV18cxMzJhW1',
+      inputs: {},
+      systemVariables: {},
+      userVariables: {},
+    }
+  </script>
+  <script src="https://udify.app/embed.min.js" id="YOKHnV18cxMzJhW1" defer></script>
+  <style>
+    #dify-chatbot-bubble-button {
+      background-color: #1c64f2 !important;
+    }
+    #dify-chatbot-bubble-window {
+      width: 24rem !important;
+      height: 40rem !important;
+    }
+  </style>
+</head>
+<body>
+  <!-- 导航栏 -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">Logo</a>
+      <ul class="nav__links">
+        <li><a href="#about">关于</a></li>
+        <li><a href="#experience">经历</a></li>
+        <li><a href="#skills">技能</a></li>
+        <li><a href="#contact">联系</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <!-- 首屏 -->
+    <section class="hero">
+      <div class="hero__avatar"></div>
+      <h1 class="hero__name">洛克为</h1>
+      <p class="hero__role">职业 / 身份</p>
+      <p class="hero__bio">
+        热爱学习、专注成长，欢迎了解我的经历与项目。
+      </p>
+      <div class="hero__actions">
+        <a href="#about" class="btn btn--primary">了解更多</a>
+        <a href="#contact" class="btn btn--ghost">联系我</a>
+      </div>
+      <div class="hero__scroll">
+        <span></span>
+      </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section class="section" id="about">
+      <div class="section__inner">
+        <span class="section__label">关于我</span>
+        <h2 class="section__title">了解我的故事</h2>
+        <div class="about__grid">
+          <div class="about__text">
+            <p>
+              这里介绍你的背景、兴趣爱好、职业方向和目前正在做的事情。
+              你可以写下自己的成长经历、价值观以及未来想要达成的目标。
+            </p>
+            <p>
+              例如：我热爱产品设计与前端开发，专注于打造简洁而实用的数字体验。
+              业余时间喜欢阅读、旅行和摄影，相信持续学习是保持竞争力的关键。
+            </p>
+          </div>
+          <ul class="about__info">
+            <li><span class="about__key">城市</span><span>你的城市</span></li>
+            <li><span class="about__key">邮箱</span><span>your@email.com</span></li>
+            <li><span class="about__key">电话</span><span>138****8888</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 经历 -->
+    <section class="section section--alt" id="experience">
+      <div class="section__inner">
+        <span class="section__label">经历</span>
+        <h2 class="section__title">教育与工作</h2>
+        <div class="timeline">
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card">
+              <span class="timeline__date">2024 — 至今</span>
+              <h4>公司名称</h4>
+              <p>职位 · 在这里描述你的工作内容和成果</p>
+            </div>
+          </div>
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card">
+              <span class="timeline__date">2020 — 2024</span>
+              <h4>学校名称</h4>
+              <p>专业 · 学位或相关成就</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 技能 -->
+    <section class="section" id="skills">
+      <div class="section__inner">
+        <span class="section__label">技能</span>
+        <h2 class="section__title">我的专长</h2>
+        <div class="skills__grid">
+          <div class="skill-card">
+            <div class="skill-card__icon">🌐</div>
+            <h4>前端开发</h4>
+            <p>HTML / CSS / JavaScript / React</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card__icon">🎨</div>
+            <h4>UI 设计</h4>
+            <p>Figma / 用户体验 / 交互设计</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card__icon">📋</div>
+            <h4>项目管理</h4>
+            <p>需求分析 / 团队协作 / 敏捷开发</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card__icon">💬</div>
+            <h4>沟通表达</h4>
+            <p>演讲 / 写作 / 跨部门协调</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 联系 -->
+    <section class="section section--alt" id="contact">
+      <div class="section__inner">
+        <span class="section__label">联系</span>
+        <h2 class="section__title">保持联系</h2>
+        <p class="contact__desc">
+          欢迎通过以下方式找到我，期待与你的交流。
+        </p>
+        <div class="contact__list">
+          <a href="mailto:your@email.com" class="contact__item">
+            <span class="contact__icon">✉️</span>
+            <span class="contact__text">your@email.com</span>
+          </a>
+          <a href="#" class="contact__item">
+            <span class="contact__icon">🐙</span>
+            <span class="contact__text">GitHub</span>
+          </a>
+          <a href="#" class="contact__item">
+            <span class="contact__icon">💼</span>
+            <span class="contact__text">LinkedIn</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 洛克为. All rights reserved.</p>
+  </footer>
+</body>
+</html>
